@@ -1,5 +1,5 @@
 {
-  "updated": "2026-09-15",
+  "updated": "2026-09-29",
   "issues": [
     {
       "id": "2026-06-indonesia-ai",
@@ -614,6 +614,75 @@
           "t_zh": "二次冶金：高公差钢种的品质守门员",
           "b_en": "Because EAFs rely heavily on recycled scrap containing residual tramp elements such as copper, tin, and nickel, secondary metallurgy — refining performed in the ladle after initial tapping — is the critical gatekeeper for high-tolerance grades. In vacuum degassing (VD), molten steel is placed under deep vacuum so that dissolved gases, primarily hydrogen and nitrogen, bubble rapidly out of solution; eliminating hydrogen is mandatory to avoid hydrogen-induced cracking, or embrittlement, in pipeline, defense, and structural steels. In the ladle furnace (LF), the ladle acts as a chemical reactor where submerged graphite electrodes reheat the bath, synthetic slag absorbs non-metallic inclusions, and ferroalloys such as ferrosilicon or ferromanganese are added to hit precise chemistry targets. In continuous casting, automated stopper rods regulate the flow of liquid steel from the ladle into a water-cooled copper mold via a tundish, while electromagnetic stirring (EMS) prevents elemental segregation to yield uniform billets and blooms.",
           "b_zh": "由于电弧炉大量依赖含铜、锡、镍等残余杂质元素的回收废钢，二次冶金——即出钢后在钢包内进行的精炼——成为高公差钢种的关键守门员。真空脱气（VD）将钢液置于深度真空环境，使溶解气体（主要为氢与氮）迅速以气泡形式脱出；去除氢元素是管线钢、国防用钢与结构钢避免氢致开裂（氢脆）的必要条件。钢包精炼炉（LF）则将钢包化为化学反应器：浸没式石墨电极为钢液再加热，合成渣吸附非金属夹杂物，并加入硅铁、锰铁等铁合金以命中精确的成分要求。连续铸造阶段，自动塞棒经中间包调节钢液由钢包流入水冷铜结晶器，电磁搅拌（EMS）防止元素偏析，从而获得组织均匀的方坯与大方坯。"
+        }
+      ]
+    },
+    {
+      "id": "2026-09-indonesia-metals-datacenters",
+      "src_id": "1Zw1LI6yaGzpzceHiDu0yfcd4hlx7wMN_",
+      "sort_date": "2026-09-29",
+      "date_en": "September 2026",
+      "date_zh": "2026 年 9 月",
+      "tags_en": "Indonesia · Mining · Steel · Data Centers",
+      "tags_zh": "印尼 · 矿业 · 钢铁 · 数据中心",
+      "title_en": "Indonesia in late September 2026 — from physical downstreaming to pricing power, green steel's cost wall, and Batam's gigawatt data-center surge",
+      "title_zh": "2026 年 9 月下旬的印尼——从实物下游化迈向定价权、绿色钢铁的成本高墙，以及巴淡岛吉瓦级数据中心热潮",
+      "intro_en": "Across metallurgy, steel, and data centers, Indonesia is moving up the value chain on three fronts at once: contesting global pricing power for critical minerals, confronting the energy-cost wall that stands between its mills and green steel, and absorbing a wave of data-center capital that is already testing the limits of the grid.",
+      "intro_zh": "在冶金、钢铁与数据中心三大领域，印尼正同时沿三条战线向价值链上游推进：争夺关键矿产的全球定价权、直面横亘在钢厂不绿色钢铁之间的能源成本高墙，并承接一波已在考验电网极限的数据中心资本浪潮。",
+      "items": [
+        {
+          "t_en": "Indonesia pushes for pricing power in critical minerals with the BMKS exchange",
+          "t_zh": "印尼推动关键矿产定价权，发起 BMKS 交易所",
+          "b_en": "Indonesia is shifting from purely physical downstream processing (Hilirisasi) toward what officials describe as \"financial downstreaming.\" By establishing the BMKS exchange, the country aims to capture global pricing power over nickel and other critical minerals, seeking to break the traditional pricing architecture centered on the London Metal Exchange (LME).",
+          "b_zh": "印尼正从单纯的「实物下游化加工」（Hilirisasi）转向「金融下游化」，尝试透过成立 BMKS 交易所，夺取镍等关键矿产（critical minerals）的全球定价权，企图打破伦敦金属交易所（LME）的传统定价架构。"
+        },
+        {
+          "t_en": "METEC & GIFA Indonesia 2026 draws strong regional turnout",
+          "t_zh": "2026 年印尼国际冶金展（METEC & GIFA Indonesia）举行",
+          "b_en": "In mid-September 2026, the annual metallurgy and foundry exhibition was held at the Jakarta International Expo, drawing a large contingent of Chinese and international suppliers of metallurgical equipment and technical solutions. Turnout indicated that demand across Southeast Asia's metal processing and smelting sector remains active.",
+          "b_zh": "2026 年 9 月中旬，印尼雅加达展览中心举办了年度冶金与铸造展览，吸引众多中资与国际冶金装备、技术解决方案企业参展，展现东南亚金属加工与冶炼领域的需求仍保持活跃。"
+        },
+        {
+          "t_en": "Nickel smelting safety and regulatory oversight under scrutiny",
+          "t_zh": "镍冶炼安全与监管机制引发关注",
+          "b_en": "As nickel and metals smelting capacity keeps expanding at hubs on Sulawesi such as the Morowali Industrial Park, authorities and civil-society groups are pressing for stricter oversight of occupational safety standards and environmental impact at high-pressure acid leach (HPAL) and rotary kiln-electric furnace (RKEF) facilities.",
+          "b_zh": "随着苏拉威西岛（如莫罗瓦利工业园 Morowali）等重镇的镍与金属冶炼产能持续扩大，官方与社会团体对高压酸浸（HPAL）及回转窑电炉（RKEF）厂区的工安标准与环境影响提出了更严格的监督要求。"
+        },
+        {
+          "t_en": "Green steel transition runs into a high energy-cost bottleneck",
+          "t_zh": "绿色钢铁转型面临高能源成本瓶颈",
+          "b_en": "Indonesian steelmakers including Krakatau Steel are attempting a green steel transition built on hydrogen and low-carbon technologies. For now the effort is constrained by high electricity costs, insufficient clean-energy supply, and dependence on foreign technology — leaving green steel without price competitiveness in the market over the near term.",
+          "b_zh": "印尼钢铁业（如 Krakatau Steel 等）尝试透过氢能与低碳技术转型绿色钢铁，但目前受到高昂电力成本、清洁能源供应不足以及对外国技术依赖的制约，短期间绿色钢铁在市场上仍缺乏价格竞争力。"
+        },
+        {
+          "t_en": "Slab and billet prices under downward pressure",
+          "t_zh": "钢坯／钢板（Slab）价格承压下调",
+          "b_en": "Amid global and regional supply-demand adjustment, Indonesian FOB export quotations for billet and slab have edged lower. Mills are reworking their product mix in response to buyers' price expectations.",
+          "b_zh": "受全球与区域钢铁供需调整影响，印尼钢坯与板材（Slab）出口 FOB 报价出现小幅回落，钢厂正根据买方预期调整产品结构。"
+        },
+        {
+          "t_en": "Government tightens tax compliance enforcement on steel producers",
+          "t_zh": "政府加强对钢企的税务合规与逃税打击",
+          "b_en": "Using systematic data analytics, Indonesia's tax authorities have launched targeted inspections and audits of steel companies suspected of failing to remit value-added tax (VAT) as required, part of an effort to uphold fair competition in the domestic market.",
+          "b_zh": "印尼税务部门运用系统数据分析，针对部分钢铁企业涉嫌未按规定缴纳增值税（VAT）等行为展开专案突击检查与审查，维护国内公平竞争秩序。"
+        },
+        {
+          "t_en": "Explosive growth at Batam's Nongsa Digital Park",
+          "t_zh": "巴淡岛农沙数字园区（Nongsa Digital Park）迎来爆炸性成长",
+          "b_en": "Leveraging proximity to Singapore and a policy arbitrage of \"Singapore connectivity at Indonesian cost,\" the Batam special economic zone has attracted planned IT equipment capacity of as much as 1.47 gigawatts (GW). Expansion is under way, with four additional large-scale data centers in planning.",
+          "b_zh": "依托与新加坡的近距离优势及「新加坡连接、印尼成本」的政策套利，巴淡岛经济特区已吸引高达 1.47 吉瓦（GW）的 IT 设备容量规划，目前正在进行扩建并规划新增 4 座大型数据中心。"
+        },
+        {
+          "t_en": "Power supply and load challenges come into view",
+          "t_zh": "电力供应与负荷挑战浮现",
+          "b_en": "Data-center electricity consumption in Indonesia is climbing quickly, with close to 99% of national data-center capacity concentrated in Java and other core regions. In locations such as Batam, data-center demand is projected to exceed half of local peak load by 2029, prompting the government and state utility PLN to formulate new tariff and infrastructure-assurance policies.",
+          "b_zh": "印尼数据中心用电量快速成长，目前全国数据中心容量有近 99% 集中于爪哇等核心区域。在巴淡岛等地，预估至 2029 年数据中心的用电需求将超过当地峰值负荷的一半，政府与国家电力公司（PLN）正在制定新的电价与基础设施保障政策。"
+        },
+        {
+          "t_en": "Multinational operators keep injecting capital",
+          "t_zh": "跨国巨头持续注入资本",
+          "b_en": "Foreign investors and cloud service providers such as Digital Edge are committing substantial capital to large AI data-center campuses in Bekasi and around Jakarta. Indonesia's overall data-center market is expected to sustain a double-digit compound annual growth rate over the coming years.",
+          "b_zh": "例如 Digital Edge 等外资与云端服务商正斥巨资在勿加泗（Bekasi）及雅加达周边兴建大型 AI 数据中心园区，印尼数据中心市场总规模预计在未来数年保持双位数复合年成长率。"
         }
       ]
     }
